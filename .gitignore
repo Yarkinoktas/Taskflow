@@ -1,0 +1,5 @@
+node_modules/
+requests.log
+.env
+.DS_Store
+.postman/
